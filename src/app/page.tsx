@@ -34,6 +34,16 @@ export default function Page() {
               </a>
               ). Double check for current food allergies.
             </li>
+<li className="pt-1">
+              <a
+                href="https://docs.google.com/spreadsheets/d/1WMxKTdQtN-1tsDfB_PxnfWT45vQMGFoW78KVBmKQW_c/edit?usp=sharing"
+                className="text-sky-600 hover:text-sky-800 underline break-words"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Building cleaning
+              </a>
+            </li>
             <li className="pt-1">
               Bishop&apos;s Hang Out: Cereal Sunday. All priests and young women
               class 16-18 are invited to the Shumway&apos;s home on the third
