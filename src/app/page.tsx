@@ -69,8 +69,8 @@ export default function Page() {
         <LineItemBold middle="Bearing of Testimony" />
         */}
 
-        <LineItem left="Speaker" right="" />
-        <LineItem left="Speaker" right="" />
+        <LineItem left="Speaker" right="Elder Isaksen" />
+        <LineItem left="Speaker" right="Elder Murray" />
 
         <LineItem
           left="Intermediate Hymn"
