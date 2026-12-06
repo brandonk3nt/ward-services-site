@@ -20,7 +20,7 @@ export default function Page() {
           </div>
           <ol className="list-decimal ml-5 sticky">
             <li className="pt-1">
-              The Ward Christmas party is on Friday, December 11th at 
+              The Ward Christmas party is on Friday, December 11th at 6 PM.
             </li>
             <li className="pt-1">
               Love Share Invite, December Operative Practice - "Arrange to have the missionaries teach a lesson on member missionary work during: Family Home Evenings, Missionary Visits to Members, and/or At Missionary Meal Times."
