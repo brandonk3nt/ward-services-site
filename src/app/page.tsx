@@ -20,7 +20,10 @@ export default function Page() {
           </div>
           <ol className="list-decimal ml-5 sticky">
             <li className="pt-1">
-              Love Share Invite, November Operative Practice - "Arrange to have the missionaries teach a lesson on member missionary work during: Family Home Evenings, Missionary Visits to Members, and/or At Missionary Meal Times."
+              The Ward Christmas party is on Friday, December 11th at 
+            </li>
+            <li className="pt-1">
+              Love Share Invite, December Operative Practice - "Arrange to have the missionaries teach a lesson on member missionary work during: Family Home Evenings, Missionary Visits to Members, and/or At Missionary Meal Times."
             </li>
             <li className="pt-1">
               Missionary Meal Signup. (
@@ -58,9 +61,9 @@ export default function Page() {
 
         <LineItem
           left="Opening Hymn"
-          middle="Hark the Herald Angels Sing"
-          right="209"
-          link="https://www.churchofjesuschrist.org/media/music/songs/hark-the-herald-angels-sing?lang=eng"
+          middle="I Heard the Bells on Christmas Day"
+          right="214"
+          link="https://www.churchofjesuschrist.org/media/music/songs/i-heard-the-bells-on-christmas-day?lang=eng"
         />
         <LineItem left="Invocation" right="By Invitation" />
 
@@ -68,17 +71,16 @@ export default function Page() {
 
         <LineItem
           left="Sacrament Hymn"
-          middle="Again We Meet Around the Board"
-          right="186"
-          link="https://www.churchofjesuschrist.org/media/music/songs/again-we-meet-around-the-board?lang=eng"
+          middle="How Great the Wisdom and the Love"
+          right="195"
+          link="https://www.churchofjesuschrist.org/media/music/songs/how-great-the-wisdom-and-the-love?lang=eng"
         />
 
         <LineItemBold middle="Administration of the Sacrament" />
 
-        {/*
         <LineItemBold middle="Bearing of Testimony" />
-        */}
 
+        {/*
         <LineItem left="Speaker" right="Elder Isaksen" />
         <LineItem left="Speaker" right="Elder Murray" />
 
@@ -89,12 +91,13 @@ export default function Page() {
         />
 
         <LineItem left="Speaker" right="Maggie Clifford" />
+        */}
 
         <LineItem
           left="Closing Hymn"
-          middle="While Shepherds Watched Their Flocks by Night"
-          right="211"
-          link="https://www.churchofjesuschrist.org/media/music/songs/while-shepherds-watched-their-flocks-by-night?lang=eng"
+          middle="O Little Town of Bethlehem"
+          right="208"
+          link="https://www.churchofjesuschrist.org/media/music/songs/o-little-town-of-bethlehem?lang=eng"
         />
 
         <LineItem left="Benediction" right="By Invitation" />
